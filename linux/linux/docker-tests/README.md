@@ -6,7 +6,7 @@
 - [Nginx](/linux/linux/docker-tests/Nginx.md)
 
 
-- [Apache](/linux/linux/docker-tests/Apache/)
+- [Apache](/linux/linux/docker-tests/Apache/apache.md)
 
 
-- [Adminer]
+- [Adminer](/linux/linux/docker-tests/Adminer/adminer.md)
