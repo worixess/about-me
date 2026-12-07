@@ -1,12 +1,22 @@
 ### Навигация
 
-- [Welcome-to-Docker](/linux/linux/docker-tests/Welcome-to-Docker.md)
+- 1. [Welcome-to-Docker](/linux/linux/docker-tests/Welcome-to-Docker.md)
 
 
-- [Nginx](/linux/linux/docker-tests/Nginx.md)
+- 2. [Nginx](/linux/linux/docker-tests/Nginx.md)
 
 
-- [Apache](/linux/linux/docker-tests/Apache/apache.md)
+- 3. [Apache](/linux/linux/docker-tests/Apache/README.md)
 
 
-- [Adminer](/linux/linux/docker-tests/Adminer/adminer.md)
+- 4. [Adminer](/linux/linux/docker-tests/Adminer/README.md)
+
+
+- 5. [AltLinux](/linux/linux/docker-tests/AltLinux/README.md)
+
+
+- 6. [DOOM](/linux/linux/docker-tests/DOOM/README.md)
+
+
+- 7. [Python](/linux/linux/docker-tests/Python/README.md)
+
