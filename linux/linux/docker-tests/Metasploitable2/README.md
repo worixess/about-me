@@ -8,7 +8,7 @@ docker ps -a
 docker images
 ```
 
-![alt text](Containers.png)
+![alt text](Check.png)
 
 ### 2. Проверка порта
 
