@@ -7,4 +7,5 @@
 1. [Flask + Python](/linux/DockerFiles/Flask+Python/README.md)
 1. [Приложение на C# (.NET) с публикацией](/linux/DockerFiles/Dotnet/README.md)
 1. [Консольное приложение на C++](/linux/DockerFiles/Cpp/README.md)
-1. [Консольное приложение на C++ и FTXUI]
+1. [Консольное приложение на C++ и FTXUI](/linux/DockerFiles/CppFTXUI/README.md)
+1. []
