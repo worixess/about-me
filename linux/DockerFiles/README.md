@@ -20,3 +20,4 @@
 1. [Qt5 / C++ (Dockerfile)](/linux/DockerFiles/Qt5/README.md)
 1. [Qt6 / C++ (Dockerfile)](/linux/DockerFiles/Qt6/README.md)
 1. [PostgreSQL + Adminer (Dockerfile)](/linux/DockerFiles/SQL-Adminer/README.md)
+1. [PostgreSQL + pgAdmin (Dockerfile)](/linux/DockerFiles/SQL-pgAdmin/README.md)
