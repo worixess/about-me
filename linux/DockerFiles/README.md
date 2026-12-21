@@ -14,3 +14,4 @@
 1. [Приложение на Ruby](/linux/DockerFiles/Ruby/README.md)
 1. [Приложение на PHP](/linux/DockerFiles/PHP/README.md)
 1. [Node.js (Dockerfile)](/linux/DockerFiles/NodeDocker/README.md)
+1. [Приложение на TypeScript](/linux/DockerFiles/TypeScript/README.md)
