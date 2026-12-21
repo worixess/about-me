@@ -8,4 +8,5 @@
 1. [Приложение на C# (.NET) с публикацией](/linux/DockerFiles/Dotnet/README.md)
 1. [Консольное приложение на C++](/linux/DockerFiles/Cpp/README.md)
 1. [Консольное приложение на C++ и FTXUI](/linux/DockerFiles/CppFTXUI/README.md)
-1. []
+1. [Псевдографическое приложение на C++ и FTXUI (Wow)](/linux/DockerFiles/FTXUI-wow/README.md)
+1. [Оконное приложение на C++ и FLTK]()
