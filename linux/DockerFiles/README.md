@@ -11,3 +11,4 @@
 1. [Псевдографическое приложение на C++ и FTXUI (Wow)](/linux/DockerFiles/FTXUI-wow/README.md)
 1. [Оконное приложение на C++ и FLTK](/linux/DockerFiles/CppFLTK/README.md)
 1. [Приложение на Rust](/linux/DockerFiles/Rust/README.md)
+1. [Приложение на Ruby](/linux/DockerFiles/Ruby/README.md)
