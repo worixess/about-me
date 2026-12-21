@@ -12,3 +12,4 @@
 1. [Оконное приложение на C++ и FLTK](/linux/DockerFiles/CppFLTK/README.md)
 1. [Приложение на Rust](/linux/DockerFiles/Rust/README.md)
 1. [Приложение на Ruby](/linux/DockerFiles/Ruby/README.md)
+1. [Приложение на PHP](/linux/DockerFiles/PHP/README.md)
