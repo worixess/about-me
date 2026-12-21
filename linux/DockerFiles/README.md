@@ -17,3 +17,4 @@
 1. [Приложение на TypeScript](/linux/DockerFiles/TypeScript/README.md)
 1. [Pascal (Dockerfile)](/linux/DockerFiles/Pascal/README.md)
 1. [Java (Dockerfile)](/linux/DockerFiles/Java/README.md)
+1. [Qt5 / C++ (Dockerfile)](/linux/DockerFiles/Qt5/README.md)
