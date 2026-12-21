@@ -5,3 +5,4 @@
 1. [Статический сайт на веб-сервисе Nginx](/linux/DockerFiles/StaticSiteNginx/README.md)
 1. [Простое прложение на Python](/linux/DockerFiles/EasyPython/README.md)
 1. [Flask + Python](/linux/DockerFiles/Flask+Python/README.md)
+1. [Приложение на C# (.NET) с публикацией](/linux/DockerFiles/Dotnet/README.md)
